@@ -1,0 +1,13 @@
+{
+	"commentStamp" : "",
+	"super" : "SBSListItemTag",
+	"category" : "Bootstrap5-Core-Base",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"sizeStyle"
+	],
+	"name" : "SBSTabListItemTag",
+	"type" : "normal"
+}

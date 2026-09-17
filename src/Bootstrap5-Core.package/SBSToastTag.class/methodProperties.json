@@ -1,0 +1,15 @@
+{
+	"instance" : {
+		"beAnAlert" : "",
+		"autohide:" : "",
+		"animation:" : "",
+		"beBottomMiddle" : "",
+		"beTopMiddle" : "",
+		"initialize" : "",
+		"delayClosing:" : "",
+		"beAnUpdate" : "",
+		"beTopRight" : "",
+		"defaultStyleClass" : ""
+	},
+	"class" : { }
+}

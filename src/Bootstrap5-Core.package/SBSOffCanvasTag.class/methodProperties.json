@@ -1,0 +1,15 @@
+{
+	"instance" : {
+		"hideBackdrop" : "",
+		"preventBackdropClick" : "",
+		"hideOnLargeScreenAndBigger" : "",
+		"fromEnd" : "",
+		"scrollBody" : "",
+		"fromBottom" : "",
+		"fromStart" : "",
+		"defaultStyleClass" : "",
+		"hideOnMediumScreenAndBigger" : "",
+		"fromTop" : ""
+	},
+	"class" : { }
+}

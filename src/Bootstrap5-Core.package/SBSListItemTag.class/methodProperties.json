@@ -1,0 +1,39 @@
+{
+	"instance" : {
+		"alignItemsCenterSmall" : "2026-09-17T07:22:27.9629-04:00",
+		"tag" : "2026-07-18T17:06:17.111675-04:00",
+		"alignItemsCenterLarge" : "2026-09-17T07:22:27.925483-04:00",
+		"initialize" : "2026-07-18T17:06:17.11132-04:00",
+		"alignItemsStartVeryLarge" : "2026-09-17T07:22:27.942038-04:00",
+		"alignItemsStartSmall" : "2026-09-17T07:22:27.954766-04:00",
+		"alignItemsStartLarge" : "2026-09-17T07:22:27.917277-04:00",
+		"defaultStyleClass" : "2026-07-18T17:06:17.111188-04:00",
+		"alignItemsStretchSmall" : "2026-09-17T07:22:27.975033-04:00",
+		"alignItemsBaselineMedium" : "2026-09-17T07:22:27.950716-04:00",
+		"beActive" : "2026-09-17T07:20:49.861035-04:00",
+		"alignItemsStart" : "2026-09-17T07:22:27.921437-04:00",
+		"alignItemsStretchLarge" : "2026-09-17T07:22:27.908935-04:00",
+		"alignItemsEndSmall" : "2026-09-17T07:22:27.958836-04:00",
+		"alignItemsStartMedium" : "2026-09-17T07:22:27.987222-04:00",
+		"beDisabled" : "2026-09-17T07:20:49.852432-04:00",
+		"alignItemsEndVeryLarge" : "2026-09-17T07:22:27.979074-04:00",
+		"alignItemsEnd" : "2026-09-17T07:22:27.899499-04:00",
+		"alignItemsCenterVeryLarge" : "2026-09-17T07:22:27.933921-04:00",
+		"alignItemsBaseline" : "2026-09-17T07:22:27.913124-04:00",
+		"alignItemsStretch" : "2026-09-17T07:22:27.99598-04:00",
+		"alignItemsStretchVeryLarge" : "2026-09-17T07:22:27.966948-04:00",
+		"alignItemsStretchMedium" : "2026-09-17T07:22:27.929585-04:00",
+		"beActiveIf:" : "2026-09-17T07:20:49.839547-04:00",
+		"alignItemsBaselineVeryLarge" : "2026-09-17T07:22:27.991277-04:00",
+		"beDisabledIf:" : "2026-09-17T07:20:49.872815-04:00",
+		"alignItemsEndLarge" : "2026-09-17T07:22:28.000055-04:00",
+		"alignItemsBaselineSmall" : "2026-09-17T07:22:27.946068-04:00",
+		"alignItemsBaselineLarge" : "2026-09-17T07:22:27.983179-04:00",
+		"alignItemsCenterMedium" : "2026-09-17T07:22:27.97099-04:00",
+		"alignItemsCenter" : "2026-09-17T07:22:27.904707-04:00",
+		"alignItemsEndMedium" : "2026-09-17T07:22:27.937983-04:00"
+	},
+	"class" : {
+		"isAbstract" : "2026-07-18T17:06:17.111081-04:00"
+	}
+}

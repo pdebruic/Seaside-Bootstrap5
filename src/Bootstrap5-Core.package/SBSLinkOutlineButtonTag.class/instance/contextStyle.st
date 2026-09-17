@@ -1,0 +1,4 @@
+flattened-traits
+contextStyle
+
+	^contextStyle

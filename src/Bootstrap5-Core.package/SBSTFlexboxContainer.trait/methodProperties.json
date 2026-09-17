@@ -1,0 +1,37 @@
+{
+	"instance" : {
+		"flexRowVeryLargeReverse" : "2026-07-18T17:06:17.020454-04:00",
+		"flexRowMediumReverse" : "2026-07-18T17:06:17.01854-04:00",
+		"flex" : "2026-07-18T17:06:17.015206-04:00",
+		"flexColumnSmall" : "2026-07-18T17:06:17.016539-04:00",
+		"flexRowLargeReverse" : "2026-07-18T17:06:17.018229-04:00",
+		"flexVeryLarge" : "2026-07-18T17:06:17.020941-04:00",
+		"flexColumn" : "2026-07-18T17:06:17.01552-04:00",
+		"flexColumnLarge" : "2026-07-18T17:06:17.015743-04:00",
+		"flexColumnLargeReverse" : "2026-07-18T17:06:17.015915-04:00",
+		"flexRowMedium" : "2026-07-18T17:06:17.018385-04:00",
+		"flexMedium" : "2026-07-18T17:06:17.017607-04:00",
+		"flexColumnMedium" : "2026-07-18T17:06:17.016074-04:00",
+		"flexRowSmall" : "2026-07-18T17:06:17.018869-04:00",
+		"flexLarge" : "2026-07-18T17:06:17.017302-04:00",
+		"flexLargeInline" : "2026-07-18T17:06:17.017454-04:00",
+		"flexMediumInline" : "2026-07-18T17:06:17.017762-04:00",
+		"flexColumnSmallReverse" : "2026-07-18T17:06:17.016691-04:00",
+		"flexColumnVeryLarge" : "2026-07-18T17:06:17.016844-04:00",
+		"flexRow" : "2026-07-18T17:06:17.017917-04:00",
+		"flexRowLarge" : "2026-07-18T17:06:17.018073-04:00",
+		"flexRowReverse" : "2026-07-18T17:06:17.018702-04:00",
+		"flexRowVeryLarge" : "2026-07-18T17:06:17.019935-04:00",
+		"flexSmall" : "2026-07-18T17:06:17.020612-04:00",
+		"flexRowSmallReverse" : "2026-07-18T17:06:17.019037-04:00",
+		"flexSmallInline" : "2026-07-18T17:06:17.020778-04:00",
+		"flexInline" : "2026-07-18T17:06:17.017152-04:00",
+		"flexColumnReverse" : "2026-07-18T17:06:17.016383-04:00",
+		"flexVeryLargeInline" : "2026-07-18T17:06:17.021151-04:00",
+		"flexColumnMediumReverse" : "2026-07-18T17:06:17.016229-04:00",
+		"flexColumnVeryLargeReverse" : "2026-07-18T17:06:17.016996-04:00"
+	},
+	"class" : {
+		"flattenIntoUsers" : "2026-09-17T07:21:42.465871-04:00"
+	}
+}

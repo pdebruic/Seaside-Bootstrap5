@@ -1,0 +1,16 @@
+{
+	"commentStamp" : "",
+	"super" : "SBSAnchorTag",
+	"category" : "Bootstrap5-Core",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"type",
+		"sizeStyle",
+		"modifier",
+		"contextStyle"
+	],
+	"name" : "SBSLinkButtonTag",
+	"type" : "normal"
+}

@@ -1,0 +1,11 @@
+{
+	"instance" : { },
+	"class" : {
+		"addLoadScriptTo:" : "",
+		"isAbstract" : "",
+		"bootstrapSourceBaseUrl" : "",
+		"deleteLargeSourceStrings" : "",
+		"versionString" : "",
+		"downloadBootstrapSourcesIntoImage" : ""
+	}
+}

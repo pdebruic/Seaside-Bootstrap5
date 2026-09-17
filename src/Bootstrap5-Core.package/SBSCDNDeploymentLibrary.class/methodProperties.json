@@ -1,0 +1,13 @@
+{
+	"instance" : {
+		"updateRoot:" : ""
+	},
+	"class" : {
+		"addLoadScriptTo:" : "",
+		"cdnJSLocation" : "",
+		"calculateLocationIntegrityFor:" : "",
+		"locationIntegrityFor:" : "",
+		"calculateLocationIntegrity" : "",
+		"cdnCSSLocation" : ""
+	}
+}

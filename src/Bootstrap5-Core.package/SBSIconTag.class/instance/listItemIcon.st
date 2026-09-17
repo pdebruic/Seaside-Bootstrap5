@@ -1,0 +1,3 @@
+options
+listItemIcon
+	^self 

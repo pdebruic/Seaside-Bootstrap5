@@ -1,0 +1,11 @@
+{
+	"commentStamp" : "",
+	"super" : "SBSLinkButtonTag",
+	"category" : "Bootstrap5-Core",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [ ],
+	"name" : "SBSLinkOutlineButtonTag",
+	"type" : "normal"
+}

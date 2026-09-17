@@ -1,0 +1,4 @@
+flattened-traits
+sizeStyle
+
+	^sizeStyle

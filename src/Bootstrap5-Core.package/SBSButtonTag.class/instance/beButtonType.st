@@ -1,0 +1,4 @@
+options
+beButtonType
+
+	self bePush

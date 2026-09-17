@@ -1,0 +1,9 @@
+{
+	"instance" : {
+		"initialize" : "",
+		"tabTarget:" : "",
+		"beActiveIf:" : "",
+		"defaultStyleClass" : ""
+	},
+	"class" : { }
+}

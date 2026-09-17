@@ -1,0 +1,15 @@
+{
+	"commentStamp" : "",
+	"super" : "Object",
+	"category" : "Bootstrap5-Core-Utilities",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"navigationBarTag",
+		"modifier",
+		"contextStyle"
+	],
+	"name" : "SBSNavbarBackground",
+	"type" : "normal"
+}

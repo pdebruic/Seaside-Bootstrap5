@@ -1,0 +1,32 @@
+{
+	"instance" : {
+		"alignItemsCenterSmall" : "2026-07-18T17:06:17.024391-04:00",
+		"alignItemsCenterLarge" : "2026-07-18T17:06:17.023914-04:00",
+		"alignItemsStartVeryLarge" : "2026-07-18T17:06:17.0271-04:00",
+		"alignItemsStartSmall" : "2026-07-18T17:06:17.026851-04:00",
+		"alignItemsStartLarge" : "2026-07-18T17:06:17.026336-04:00",
+		"alignItemsStretchSmall" : "2026-07-18T17:06:17.028557-04:00",
+		"alignItemsBaselineMedium" : "2026-07-18T17:06:17.022962-04:00",
+		"alignItemsStart" : "2026-07-18T17:06:17.026087-04:00",
+		"alignItemsStretchLarge" : "2026-07-18T17:06:17.028051-04:00",
+		"alignItemsEndSmall" : "2026-07-18T17:06:17.025586-04:00",
+		"alignItemsStartMedium" : "2026-07-18T17:06:17.026593-04:00",
+		"alignItemsEndVeryLarge" : "2026-07-18T17:06:17.025833-04:00",
+		"alignItemsEnd" : "2026-07-18T17:06:17.024866-04:00",
+		"alignItemsCenterVeryLarge" : "2026-07-18T17:06:17.024627-04:00",
+		"alignItemsBaseline" : "2026-07-18T17:06:17.022437-04:00",
+		"alignItemsStretch" : "2026-07-18T17:06:17.027362-04:00",
+		"alignItemsStretchVeryLarge" : "2026-07-18T17:06:17.029554-04:00",
+		"alignItemsStretchMedium" : "2026-07-18T17:06:17.028301-04:00",
+		"alignItemsBaselineVeryLarge" : "2026-07-18T17:06:17.023439-04:00",
+		"alignItemsEndLarge" : "2026-07-18T17:06:17.025103-04:00",
+		"alignItemsBaselineSmall" : "2026-07-18T17:06:17.023202-04:00",
+		"alignItemsBaselineLarge" : "2026-07-18T17:06:17.022713-04:00",
+		"alignItemsCenterMedium" : "2026-07-18T17:06:17.024154-04:00",
+		"alignItemsCenter" : "2026-07-18T17:06:17.023677-04:00",
+		"alignItemsEndMedium" : "2026-07-18T17:06:17.025342-04:00"
+	},
+	"class" : {
+		"flattenIntoUsers" : "2026-09-17T07:21:50.192945-04:00"
+	}
+}

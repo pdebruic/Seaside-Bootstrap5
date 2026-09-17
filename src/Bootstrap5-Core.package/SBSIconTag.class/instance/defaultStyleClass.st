@@ -1,0 +1,3 @@
+accessing
+defaultStyleClass
+	^ 'bi'

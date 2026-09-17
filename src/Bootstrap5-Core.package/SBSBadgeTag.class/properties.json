@@ -1,0 +1,14 @@
+{
+	"commentStamp" : "",
+	"super" : "SBSGenericTag",
+	"category" : "Bootstrap5-Core-Base",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"modifier",
+		"contextStyle"
+	],
+	"name" : "SBSBadgeTag",
+	"type" : "normal"
+}
