@@ -4,12 +4,34 @@ I'm a Bootstrap tab pane
 Class {
 	#name : 'SBSTabPaneTag',
 	#superclass : 'SBSGenericTag',
-	#traits : 'SBSTActiveStyled',
-	#classTraits : 'SBSTActiveStyled classTrait',
 	#category : 'Bootstrap5-Core-Base',
 	#package : 'Bootstrap5-Core',
 	#tag : 'Base'
 }
+
+{ #category : 'flattened-traits' }
+SBSTabPaneTag >> beActive [
+
+	self class: 'active'
+]
+
+{ #category : 'flattened-traits' }
+SBSTabPaneTag >> beActiveIf: aBoolean [
+
+	aBoolean value ifTrue: [ self beActive ]
+]
+
+{ #category : 'flattened-traits' }
+SBSTabPaneTag >> beDisabled [
+
+	self class: 'disabled'
+]
+
+{ #category : 'flattened-traits' }
+SBSTabPaneTag >> beDisabledIf: aBoolean [
+
+	aBoolean value ifTrue: [ self beDisabled ]
+]
 
 { #category : 'defaults' }
 SBSTabPaneTag >> defaultStyleClass [

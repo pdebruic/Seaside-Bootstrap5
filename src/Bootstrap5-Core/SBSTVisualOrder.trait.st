@@ -8,6 +8,21 @@ Trait {
 	#tag : 'Traits'
 }
 
+{ #category : 'as yet unclassified' }
+SBSTVisualOrder classSide >> flattenIntoUsers [
+
+	self traitUsers do: [ :cls |
+			self instVarNames do: [ :varName |
+					(cls hasInstVarNamed: varName) ifFalse: [
+						cls addInstVarNamed: varName ] ].
+			self methods do: [ :compiledMethod |
+				"	cls compiledMethodAt: compiledMethod selector ifAbsent: ["
+							| source |
+							source := compiledMethod sourceCode.
+
+							cls compile: source classified: 'flattened-traits' ] ] 
+]
+
 { #category : 'reordering' }
 SBSTVisualOrder >> extraLargeOrder: anInteger [
 

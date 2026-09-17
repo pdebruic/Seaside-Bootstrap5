@@ -4,12 +4,34 @@ A navigation link
 Class {
 	#name : 'SBSNavigationLinkTag',
 	#superclass : 'SBSAnchorTag',
-	#traits : 'SBSTActiveStyled',
-	#classTraits : 'SBSTActiveStyled classTrait',
 	#category : 'Bootstrap5-Core-Base',
 	#package : 'Bootstrap5-Core',
 	#tag : 'Base'
 }
+
+{ #category : 'flattened-traits' }
+SBSNavigationLinkTag >> beActive [
+
+	self class: 'active'
+]
+
+{ #category : 'flattened-traits' }
+SBSNavigationLinkTag >> beActiveIf: aBoolean [
+
+	aBoolean value ifTrue: [ self beActive ]
+]
+
+{ #category : 'flattened-traits' }
+SBSNavigationLinkTag >> beDisabled [
+
+	self class: 'disabled'
+]
+
+{ #category : 'flattened-traits' }
+SBSNavigationLinkTag >> beDisabledIf: aBoolean [
+
+	aBoolean value ifTrue: [ self beDisabled ]
+]
 
 { #category : 'options' }
 SBSNavigationLinkTag >> beTab [
